@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#091322">
+    <meta name="description" content="Portfolio de Karamo Kaba, étudiant en génie informatique à l'UQAC : applications web, algorithmique et systèmes.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Karamo Kaba | Portfolio">
+    <meta property="og:description" content="Portfolio de Karamo Kaba, étudiant en génie informatique à l'UQAC : applications web, algorithmique et systèmes.">
+    <meta property="og:locale" content="fr_CA">
+    <meta name="twitter:card" content="summary">
+    <title>Karamo Kaba | Portfolio</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <script>
+      // Évite d'afficher le français une fraction de seconde aux visiteurs qui avaient choisi l'anglais.
+      try { if (localStorage.getItem('portfolio-language') === 'en') document.documentElement.classList.add('i18n-pending'); } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenu" data-i18n="skipLink">Aller au contenu</a>
+    <header class="header">
+      <nav class="navbar container" aria-label="Navigation principale" data-i18n-aria-label="navigationLabel">
+        <a class="logo" href="#accueil">KK<span>.</span></a>
+        <div class="nav-links">
+          <a href="#accueil" data-i18n="navHome">Accueil</a>
+          <a href="#apropos" data-i18n="navAbout">À propos</a>
+          <a href="#projets" data-i18n="navProjects">Projets</a>
+          <a href="#contact" data-i18n="navContact">Contact</a>
+        </div>
+        <div class="language-switch" role="group" aria-label="Choisir la langue" data-i18n-aria-label="languageLabel">
+          <button type="button" class="lang-btn active" lang="fr" aria-label="Français" data-lang="fr" aria-pressed="true">FR</button>
+          <button type="button" class="lang-btn" lang="en" aria-label="English" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </nav>
+    </header>
+    <main id="contenu" tabindex="-1">
+      <section id="accueil" class="hero container">
+        <div class="hero-content">
+          <p class="eyebrow" data-i18n="eyebrow">ÉTUDIANT EN GÉNIE INFORMATIQUE</p>
+          <h1 data-i18n="heroTitle">Bonjour, je suis Karamo Kaba.</h1>
+          <p class="hero-description" data-i18n="heroDescription">Je construis des applications web complètes, de la base de données jusqu'à l'interface, et les systèmes embarqués m'intéressent aussi.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projets" data-i18n="viewProjects">Voir mes projets</a>
+            <a class="btn btn-outline" href="assets/cv.pdf" download data-i18n="downloadCV">Télécharger mon CV</a>
+            <a class="btn btn-outline" href="#contact" data-i18n="contactButton">Me contacter</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="code-card">
+            <span class="code-comment">// profile</span>
+            <p><span class="code-key">const</span> profile = {</p>
+            <p>&nbsp; name: <span class="code-string">"Karamo Kaba"</span>,</p>
+            <p>&nbsp; program: <span class="code-string" data-i18n="codeProgram">"Génie informatique"</span>,</p>
+            <p>&nbsp; seeking: <span class="code-string" data-i18n="codeSeeking">"Stage, été 2027"</span></p>
+            <p>};</p>
+          </div>
+        </div>
+      </section>
+      <section id="apropos" class="section container">
+        <p class="section-label" data-i18n="aboutLabel">MON PARCOURS</p>
+        <h2 data-i18n="aboutTitle">À propos de moi</h2>
+        <p class="section-description" data-i18n="aboutText">Je suis étudiant au baccalauréat en génie informatique à l'Université du Québec à Chicoutimi. Je développe mes compétences à travers des projets en programmation, algorithmique et systèmes informatiques et électroniques.</p>
+        <h3 data-i18n="skillsTitle">Compétences techniques</h3>
+        <div class="skills">
+          <span>Python</span>
+          <span>C++</span>
+          <span>JavaScript</span>
+          <span>SQL / PostgreSQL</span>
+          <span>Flask</span>
+          <span>Docker</span>
+          <span>HTML / CSS</span>
+          <span>Git / GitHub</span>
+          <span>Java</span>
+        </div>
+      </section>
+      <section id="projets" class="section projects-section">
+        <div class="container">
+          <p class="section-label" data-i18n="projectsLabel">MES RÉALISATIONS</p>
+          <h2 data-i18n="projectsTitle">Projets sélectionnés</h2>
+          <div class="project-grid">
+            <article class="project-card project-featured">
+              <div class="project-icon">01 / Web</div>
+              <h3 data-i18n="kabaTitle">Kaba Realty, gestion immobilière</h3>
+              <p data-i18n="kabaDescription">Application web de gestion locative (propriétés, unités, locataires, baux, paiements et réparations), construite pour ma propre compagnie.</p>
+              <dl class="project-details">
+                <div>
+                  <dt data-i18n="roleLabel">Mon rôle</dt>
+                  <dd data-i18n="kabaRole">Conception et développement : base de données, serveur et interface.</dd>
+                </div>
+                <div>
+                  <dt data-i18n="technologyLabel">Technologies</dt>
+                  <dd data-i18n="kabaTechnologies">Python (Flask) · PostgreSQL · Docker · Stripe</dd>
+                </div>
+                <div>
+                  <dt data-i18n="challengeLabel">Difficultés résolues</dt>
+                  <dd data-i18n="kabaChallenge">Séparer les données de chaque organisation directement dans PostgreSQL (sécurité par ligne), pour que chaque client n'accède qu'à ses propres données.</dd>
+                </div>
+                <div>
+                  <dt data-i18n="resultLabel">Résultats</dt>
+                  <dd data-i18n="kabaResult">En ligne, avec un espace propriétaire et un espace locataire, le paiement du loyer par Stripe et la génération des baux en PDF.</dd>
+                </div>
+              </dl>
+              <p class="project-link-status"><span data-i18n="liveLabel">Application en ligne, accès sur compte :</span> <a href="https://kabarealty.ca" rel="noopener">kabarealty.ca</a></p>
+            </article>
+            <article class="project-card">
+              <div class="project-icon">02 / C++</div>
+              <h3 data-i18n="project1Title">Optimisation des trajets STS</h3>
+              <p data-i18n="project1Description">Modélisation d'un réseau de transport et recherche d'itinéraires avec BFS et Dijkstra.</p>
+              <dl class="project-details">
+                <div>
+                  <dt data-i18n="technologyLabel">Technologies</dt>
+                  <dd data-i18n="project1Technologies">C++ · BFS · Dijkstra</dd>
+                </div>
+              </dl>
+            </article>
+            <article class="project-card">
+              <div class="project-icon">03 / OOP</div>
+              <h3 data-i18n="project2Title">Simulation XBot</h3>
+              <p data-i18n="project2Description">Développement d'une simulation de robots utilisant les principes de programmation orientée objet.</p>
+              <dl class="project-details">
+                <div>
+                  <dt data-i18n="technologyLabel">Technologies</dt>
+                  <dd data-i18n="project2Technologies">C++ · Programmation orientée objet</dd>
+                </div>
+              </dl>
+            </article>
+            <article class="project-card">
+              <div class="project-icon">04 / <span data-i18n="systemsLabel">Systèmes</span></div>
+              <h3 data-i18n="project3Title">Téléopération minière</h3>
+              <p data-i18n="project3Description">Projet universitaire portant sur la commande à distance d'équipements miniers et les communications.</p>
+              <dl class="project-details">
+                <div>
+                  <dt data-i18n="technologyLabel">Technologies</dt>
+                  <dd data-i18n="project3Technologies">Réseaux · Simulation</dd>
+                </div>
+              </dl>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="contact" class="section container contact-section">
+        <p class="section-label" data-i18n="contactLabel">RESTONS EN CONTACT</p>
+        <h2 data-i18n="contactTitle">Travaillons ensemble</h2>
+        <p data-i18n="contactText">Ouvert aux opportunités de stage en génie informatique pour l'été 2027.</p>
+        <a class="btn btn-primary" href="mailto:kkaba5@etu.uqac.ca" data-i18n="contactButton">Me contacter</a>
+        <address class="contact-details">
+          <a href="mailto:kkaba5@etu.uqac.ca">kkaba5@etu.uqac.ca</a>
+          <a href="https://github.com/moxnsb66" rel="noopener" data-i18n="githubLink">Profil GitHub : moxnsb66</a>
+          <a href="https://www.linkedin.com/in/karamo-kaba-87b6a8264" rel="noopener" data-i18n="linkedinLink">Profil LinkedIn : Karamo Kaba</a>
+        </address>
+      </section>
+    </main>
+    <footer class="footer">
+      <p>© <span id="year">2026</span> Karamo Kaba</p>
+    </footer>
+  </body>
+</html>
